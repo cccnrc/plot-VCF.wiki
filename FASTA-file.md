@@ -1,4 +1,4 @@
-`plotVCF` was developed based on Human genome. Thus, in case you are analyzing Human data in `hg19` or `hg38` [assembly] (https://en.wikipedia.org/wiki/Reference_genome#Human_reference_genome), you do not need to pass any [FASTA file](https://en.wikipedia.org/wiki/FASTA_format), as `plotVCF` already known genome coordinates. Default `plotVCF` assembly is Human `hg38`
+`plotVCF` was developed based on Human genome. Thus, in case you are analyzing Human data in `hg19` or `hg38` [assembly](https://en.wikipedia.org/wiki/Reference_genome#Human_reference_genome), you do not need to pass any [FASTA file](https://en.wikipedia.org/wiki/FASTA_format), as `plotVCF` already known genome coordinates. Default `plotVCF` assembly is Human `hg38`
 
 On the other side, if you wish to use `plotVCF` with a different species or assembly, you need a [FASTA file](https://en.wikipedia.org/wiki/FASTA_format) to let the software know chromosome boundaries etc.
 
