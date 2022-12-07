@@ -11,6 +11,7 @@ This wiki is divided accordingly to software main sections:
 - 1.5. [RAM capacity](RAM-capacity)
 - 1.6. [FASTA file](FASTA-file)
 ## 2. How to run `plotVCF` in your R session
+- 2.1 [load `plotVCF`](Load-plotVCF)
 ## 3. Main `plotVCF` functions:
 - 3.1. Manhattan-style plots generation
 - 3.2. Chromosome summary plots generation
