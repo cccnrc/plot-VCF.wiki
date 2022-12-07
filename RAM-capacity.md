@@ -1,5 +1,5 @@
 `plotVCF` needs to load the input VCF file before it can starts to manipulate it in order to plot your variants. It means that your [RAM capacity](https://en.wikipedia.org/wiki/Random-access_memory) must be big enough to host the VCF file and the operations that need to be performed on it by `plotVCF`. 
 
-If you try to analyze files that are too big for your RAM, you will encounter memory errors. Do no desperate! There are several ways to work this out!
+If you try to analyze files that are too big for your RAM, you will encounter memory errors...but do no desperate! There are several ways to work this out! :wink: 
 
 As example, you can split your input VCF file in one different file for each chromosome (take a look at [here](https://www.biostars.org/p/9506417/)) or any other splitting method you prefer, and then run `plotVCF` on any of those files. It mans a bit more of work, but you will get your plots out as soon as you pass an input VCF file which is compatible with your RAM capacity 
