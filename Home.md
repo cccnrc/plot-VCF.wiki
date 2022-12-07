@@ -1,4 +1,4 @@
-Welcome to the `plotVCF` wiki!
+Welcome to the `plotVCF` wiki! _**<work-in-progress>**_
 
 This wiki is intended to give you a more detailed explanation of `plotVCF` usage options and capacities than what is provided in the [main GitHub page](https://github.com/cccnrc/plot-VCF). 
 
