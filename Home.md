@@ -13,7 +13,7 @@ This wiki is divided accordingly to software main sections:
 ## 2. How to run `plotVCF` in your R session
 - 2.1 [load `plotVCF`](Load-plotVCF)
 ## 3. Main `plotVCF` functions:
-- 3.1. [Manhattan-style plots generation](): visualize variants in your VCF file. Multiple plot options: position, sample, gene and/or exon, etc.
+- 3.1. [Manhattan-style plots generation](Manhattan-style-plots): visualize variants in your VCF file. Multiple plot options: position, sample, gene and/or exon, etc.
     - 3.1.1 [basic visualization plot](basic-visualization-plot)
     - 3.1.2 order
     - 3.1.3 user-defined VCF flag
