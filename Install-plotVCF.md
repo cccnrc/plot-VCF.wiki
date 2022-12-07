@@ -6,4 +6,4 @@ remotes::install_github(
 )
 ```
 
-The rest of `plotVCF` [dependencies](wiki/plotVCF-dependencies) will be automatically installed with `plotVCF`: that is why installation will probably take a while. But don;t worry to much, you need to perform it only once :wink:
+The rest of `plotVCF` [dependencies](plotVCF-dependencies) will be automatically installed with `plotVCF`: that is why installation will probably take a while. But don;t worry to much, you need to perform it only once :wink:
