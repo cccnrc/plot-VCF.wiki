@@ -1,4 +1,4 @@
-The main focus of this plots is to visualize all/specific variants in your VCF file. This is the aim of `createVCFplot()` function.
+The main focus of this plots is to visualize all/specific variants in your [VCF file](VCF-input-file). This is the aim of `createVCFplot()` function.
 
 Once you loaded `plotVCF` into your R session, you just need to point it to your VCF file and run the function on it:
 ```
