@@ -4,9 +4,9 @@ This wiki is intended to give you a more detailed explanation of `plotVCF` usage
 
 This wiki is divided accordingly to software main sections:
 1. Installation and Requirements
-- 1.1. [Installation dependencies](https://github.com/cccnrc/plot-VCF/wiki/Installation-Dependencies)
-- 1.2. Install `plotVCF`
-- 1.3. R packages dependencies
+- 1.1. [Installation dependencies](Installation-Dependencies)
+- 1.2. [Install `plotVCF`](Install-plotVCF)
+- 1.3. [plotVCF dependencies](plotVCF-dependencies)
 - 1.4. VCF input file
 - 1.5. RAM capacity
 - 1.6. FASTA files
